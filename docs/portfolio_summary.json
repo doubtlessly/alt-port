@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-05T22:38:18.237889",
+  "generated_at": "2026-12-06T06:04:54.085986",
   "summary": {
     "total_analyzed": 39,
     "market_sentiment": {
-      "bullish": 6,
-      "bearish": 2,
-      "neutral": 31
+      "bullish": 4,
+      "bearish": 3,
+      "neutral": 32
     },
     "risk_distribution": {
-      "medium": 6,
+      "medium": 5,
       "very_high": 21,
-      "high": 11,
+      "high": 12,
       "unknown": 1
     },
-    "data_quality_average": 0.9668205128205128
+    "data_quality_average": 0.9668717948717949
   },
   "ai_insights": {
     "portfolio_health": {
       "total_value": 3003977904.3995724,
-      "risk_score": 0.7074862009339482,
+      "risk_score": 0.6855078132395123,
       "diversification_score": 0.5,
-      "momentum_score": 0.16481359910400079,
-      "overall_score": 0.31910913272335084
+      "momentum_score": 0.17929815072647765,
+      "overall_score": 0.3312634458289885
     },
     "top_recommendations": [
       {
         "symbol": "BTC",
-        "action": "reduce",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 7,
-        "target_allocation": 0.025,
+        "urgency": 9,
+        "target_allocation": 0,
         "expected_roi": 0.05,
         "reasoning": [
-          "Strong rsi_14: Extreme oversold RSI: 11.6",
+          "Strong rsi_14: Extreme oversold RSI: 14.6",
           "Sell macd: MACD bearish crossover",
-          "Strong bollinger_bands: Price at lower Bollinger Band (-0.06)"
+          "Strong supertrend: SuperTrend bullish"
         ],
         "risk_level": "moderate"
       },
       {
         "symbol": "ETH",
-        "action": "accumulate",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 7,
-        "target_allocation": 0.05,
-        "expected_roi": 0.0,
+        "urgency": 9,
+        "target_allocation": 0,
+        "expected_roi": 0.05,
         "reasoning": [
-          "Strong rsi_14: Oversold RSI: 15.7",
           "Sell macd: MACD bearish crossover",
-          "Strong bollinger_bands: Price at lower Bollinger Band (-0.07)"
+          "Strong supertrend: SuperTrend bullish",
+          "Sell macd: MACD bearish crossover"
         ],
         "risk_level": "moderate"
       },
       {
         "symbol": "SOL",
-        "action": "reduce",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 7,
-        "target_allocation": 0.025,
+        "urgency": 9,
+        "target_allocation": 0,
         "expected_roi": 0.05,
         "reasoning": [
-          "Strong rsi_14: Oversold RSI: 20.1",
           "Sell macd: MACD bearish crossover",
-          "Strong bollinger_bands: Price at lower Bollinger Band (-0.07)"
+          "Strong supertrend: SuperTrend bullish",
+          "Sell supertrend: SuperTrend bearish"
         ],
         "risk_level": "moderate"
       },
@@ -96,25 +96,25 @@
       }
     ],
     "executive_summary": {
-      "overall_health": "risky",
-      "immediate_actions_needed": 29,
+      "overall_health": "good",
+      "immediate_actions_needed": 34,
       "profit_opportunities": 5,
       "risk_alerts": 3,
       "portfolio_balance": "balanced",
       "key_recommendations": [
+        {
+          "symbol": "HBAR",
+          "action": "stop_loss",
+          "reasoning": "Strong supertrend: SuperTrend bullish"
+        },
         {
           "symbol": "REZ",
           "action": "stop_loss",
           "reasoning": "Strong supertrend: SuperTrend bullish"
         },
         {
-          "symbol": "CRV",
-          "action": "strong_buy",
-          "reasoning": "Strong rsi_14: Oversold RSI: 16.4"
-        },
-        {
-          "symbol": "ZK",
-          "action": "strong_buy",
+          "symbol": "STO",
+          "action": "stop_loss",
           "reasoning": "Strong supertrend: SuperTrend bullish"
         }
       ],
@@ -122,8 +122,8 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-05T22:38:18.236531",
-    "analysis_duration": 16.353256940841675,
+    "generated_at": "2026-12-06T06:04:54.084657",
+    "analysis_duration": 16.8853919506073,
     "total_holdings": 48,
     "successful_analyses": 39,
     "data_completeness": 0.8125,
