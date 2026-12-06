@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-06T06:04:54.085986",
+  "generated_at": "2026-12-06T16:52:28.141133",
   "summary": {
     "total_analyzed": 39,
     "market_sentiment": {
-      "bullish": 4,
+      "bullish": 1,
       "bearish": 3,
-      "neutral": 32
+      "neutral": 35
     },
     "risk_distribution": {
       "medium": 5,
-      "very_high": 21,
-      "high": 12,
+      "very_high": 22,
+      "high": 11,
       "unknown": 1
     },
     "data_quality_average": 0.9668717948717949
@@ -18,23 +18,23 @@
   "ai_insights": {
     "portfolio_health": {
       "total_value": 3003977904.3995724,
-      "risk_score": 0.6855078132395123,
+      "risk_score": 0.6791292136374307,
       "diversification_score": 0.5,
-      "momentum_score": 0.17929815072647765,
-      "overall_score": 0.3312634458289885
+      "momentum_score": 0.22575808853057389,
+      "overall_score": 0.3488762916310477
     },
     "top_recommendations": [
       {
         "symbol": "BTC",
-        "action": "sell",
+        "action": "reduce",
         "confidence": 1.0,
-        "urgency": 9,
-        "target_allocation": 0,
+        "urgency": 7,
+        "target_allocation": 0.025,
         "expected_roi": 0.05,
         "reasoning": [
-          "Strong rsi_14: Extreme oversold RSI: 14.6",
           "Sell macd: MACD bearish crossover",
-          "Strong supertrend: SuperTrend bullish"
+          "Strong supertrend: SuperTrend bullish",
+          "Strong macd: MACD bullish crossover"
         ],
         "risk_level": "moderate"
       },
@@ -48,20 +48,20 @@
         "reasoning": [
           "Sell macd: MACD bearish crossover",
           "Strong supertrend: SuperTrend bullish",
-          "Sell macd: MACD bearish crossover"
+          "Strong macd: MACD bullish crossover"
         ],
         "risk_level": "moderate"
       },
       {
         "symbol": "SOL",
-        "action": "sell",
+        "action": "reduce",
         "confidence": 1.0,
-        "urgency": 9,
-        "target_allocation": 0,
+        "urgency": 5,
+        "target_allocation": 0.025,
         "expected_roi": 0.05,
         "reasoning": [
-          "Sell macd: MACD bearish crossover",
           "Strong supertrend: SuperTrend bullish",
+          "Strong macd: MACD bullish crossover",
           "Sell supertrend: SuperTrend bearish"
         ],
         "risk_level": "moderate"
@@ -84,20 +84,20 @@
         "symbol": "PEPE",
         "action": "sell",
         "confidence": 1.0,
-        "urgency": 7,
+        "urgency": 8,
         "target_allocation": 0,
         "expected_roi": 0.05,
         "reasoning": [
           "Strong supertrend: SuperTrend bullish",
           "Sell supertrend: SuperTrend bearish",
-          "Sell supertrend: SuperTrend bearish"
+          "Sell rsi_14: Overbought RSI: 82.2"
         ],
         "risk_level": "moderate"
       }
     ],
     "executive_summary": {
       "overall_health": "good",
-      "immediate_actions_needed": 34,
+      "immediate_actions_needed": 33,
       "profit_opportunities": 5,
       "risk_alerts": 3,
       "portfolio_balance": "balanced",
@@ -108,13 +108,13 @@
           "reasoning": "Strong supertrend: SuperTrend bullish"
         },
         {
-          "symbol": "REZ",
+          "symbol": "STO",
           "action": "stop_loss",
           "reasoning": "Strong supertrend: SuperTrend bullish"
         },
         {
-          "symbol": "STO",
-          "action": "stop_loss",
+          "symbol": "ZK",
+          "action": "strong_buy",
           "reasoning": "Strong supertrend: SuperTrend bullish"
         }
       ],
@@ -122,8 +122,8 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-06T06:04:54.084657",
-    "analysis_duration": 16.8853919506073,
+    "generated_at": "2026-12-06T16:52:28.139658",
+    "analysis_duration": 17.24035334587097,
     "total_holdings": 48,
     "successful_analyses": 39,
     "data_completeness": 0.8125,
