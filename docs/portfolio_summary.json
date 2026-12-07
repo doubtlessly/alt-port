@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T16:52:28.141133",
+  "generated_at": "2026-12-07T14:46:21.269656",
   "summary": {
     "total_analyzed": 39,
     "market_sentiment": {
       "bullish": 1,
-      "bearish": 3,
-      "neutral": 35
+      "bearish": 4,
+      "neutral": 34
     },
     "risk_distribution": {
       "medium": 5,
@@ -13,33 +13,19 @@
       "high": 11,
       "unknown": 1
     },
-    "data_quality_average": 0.9668717948717949
+    "data_quality_average": 0.966923076923077
   },
   "ai_insights": {
     "portfolio_health": {
       "total_value": 3003977904.3995724,
-      "risk_score": 0.6791292136374307,
+      "risk_score": 0.625316343649416,
       "diversification_score": 0.5,
-      "momentum_score": 0.22575808853057389,
-      "overall_score": 0.3488762916310477
+      "momentum_score": 0.2655072100680925,
+      "overall_score": 0.3800636221395588
     },
     "top_recommendations": [
       {
         "symbol": "BTC",
-        "action": "reduce",
-        "confidence": 1.0,
-        "urgency": 7,
-        "target_allocation": 0.025,
-        "expected_roi": 0.05,
-        "reasoning": [
-          "Sell macd: MACD bearish crossover",
-          "Strong supertrend: SuperTrend bullish",
-          "Strong macd: MACD bullish crossover"
-        ],
-        "risk_level": "moderate"
-      },
-      {
-        "symbol": "ETH",
         "action": "sell",
         "confidence": 1.0,
         "urgency": 9,
@@ -53,11 +39,25 @@
         "risk_level": "moderate"
       },
       {
-        "symbol": "SOL",
-        "action": "reduce",
+        "symbol": "ETH",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 5,
-        "target_allocation": 0.025,
+        "urgency": 7,
+        "target_allocation": 0,
+        "expected_roi": 0.05,
+        "reasoning": [
+          "Sell macd: MACD bearish crossover",
+          "Strong supertrend: SuperTrend bullish",
+          "Strong macd: MACD bullish crossover"
+        ],
+        "risk_level": "moderate"
+      },
+      {
+        "symbol": "SOL",
+        "action": "sell",
+        "confidence": 1.0,
+        "urgency": 7,
+        "target_allocation": 0,
         "expected_roi": 0.05,
         "reasoning": [
           "Strong supertrend: SuperTrend bullish",
@@ -82,38 +82,38 @@
       },
       {
         "symbol": "PEPE",
-        "action": "sell",
+        "action": "buy",
         "confidence": 1.0,
-        "urgency": 8,
-        "target_allocation": 0,
-        "expected_roi": 0.05,
+        "urgency": 7,
+        "target_allocation": 0.07500000000000001,
+        "expected_roi": 0.08807351479353738,
         "reasoning": [
           "Strong supertrend: SuperTrend bullish",
           "Sell supertrend: SuperTrend bearish",
-          "Sell rsi_14: Overbought RSI: 82.2"
+          "Strong supertrend: SuperTrend bullish"
         ],
         "risk_level": "moderate"
       }
     ],
     "executive_summary": {
       "overall_health": "good",
-      "immediate_actions_needed": 33,
+      "immediate_actions_needed": 31,
       "profit_opportunities": 5,
       "risk_alerts": 3,
       "portfolio_balance": "balanced",
       "key_recommendations": [
+        {
+          "symbol": "SYRUP",
+          "action": "stop_loss",
+          "reasoning": "Strong supertrend: SuperTrend bullish"
+        },
         {
           "symbol": "HBAR",
           "action": "stop_loss",
           "reasoning": "Strong supertrend: SuperTrend bullish"
         },
         {
-          "symbol": "STO",
-          "action": "stop_loss",
-          "reasoning": "Strong supertrend: SuperTrend bullish"
-        },
-        {
-          "symbol": "ZK",
+          "symbol": "REZ",
           "action": "strong_buy",
           "reasoning": "Strong supertrend: SuperTrend bullish"
         }
@@ -122,8 +122,8 @@
     }
   },
   "metadata": {
-    "generated_at": "2026-12-06T16:52:28.139658",
-    "analysis_duration": 17.24035334587097,
+    "generated_at": "2026-12-07T14:46:21.268055",
+    "analysis_duration": 17.28462839126587,
     "total_holdings": 48,
     "successful_analyses": 39,
     "data_completeness": 0.8125,
