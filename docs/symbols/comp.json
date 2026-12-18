@@ -1,81 +1,82 @@
 {
   "symbol": "COMP",
-  "generated_at": "2026-12-17T20:20:44.178203",
+  "generated_at": "2026-12-18T04:11:16.338258",
   "analysis": {
     "symbol": "COMP",
     "timeframes": {
       "1d": {
         "symbol": "COMP",
         "timeframe": "1d",
-        "timestamp": "2026-12-17T20:20:44.169767",
+        "timestamp": "2026-12-18T04:11:16.330360",
         "data_quality": 1.0,
         "indicators": {
-          "sma_20": 13.368500000000003,
-          "sma_50": 16.720599999999997,
-          "sma_200": 18.591850000000008,
-          "ema_12": 11.72480989894687,
-          "ema_26": 13.687084220354972,
-          "ema_50": 15.901993490320232,
+          "sma_20": 12.986000000000004,
+          "sma_50": 16.508399999999998,
+          "sma_200": 18.553400000000007,
+          "ema_12": 11.510342103842616,
+          "ema_26": 13.437286486611256,
+          "ema_50": 15.682615046394968,
           "ichimoku_tenkan_sen": 11.36,
           "ichimoku_kijun_sen": 13.7,
-          "ichimoku_senkou_span_a": 18.8075,
+          "ichimoku_senkou_span_a": 18.365000000000002,
           "ichimoku_senkou_span_b": 22.605,
-          "supertrend": 13.390989402002504,
+          "supertrend": 12.999390461802253,
           "supertrend_direction": "-1",
-          "rsi_14": 27.099225883284316,
-          "rsi_7": 29.97996770303768,
-          "macd": -1.9622743214081027,
-          "macd_signal": -1.9305396729980182,
-          "macd_histogram": -0.03173464841008444,
-          "stoch_k": 20.690797040911473,
-          "stoch_d": 21.1467717525853,
-          "williams_r": -76.75438596491226,
-          "bb_upper": 21.46454466049502,
-          "bb_middle": 13.368500000000003,
-          "bb_lower": 5.272455339504987,
-          "bb_width": 121.12121270890547,
-          "bb_position": 0.34199074317831346,
-          "atr": 0.9421618823621546,
-          "atr_percentage": 8.715651085681356,
-          "volume_sma": 7216.404594999981,
-          "volume_ratio": 0.13870403007801457,
-          "vwap": 27.008071280079136,
-          "vwap_distance": -59.97492790988987,
-          "obv": -327955.41086898005,
-          "mfi": 8.758862234305337,
-          "current_price": 10.81,
-          "price_change_24h": -37.478311162521685,
-          "price_change_7d": -35.73127229488704
+          "rsi_14": 24.545584066311275,
+          "rsi_7": 24.097888727134514,
+          "macd": -1.9269443827686406,
+          "macd_signal": -1.9323733215048498,
+          "macd_histogram": 0.005428938736209199,
+          "stoch_k": 23.347092955155677,
+          "stoch_d": 21.189283604895436,
+          "williams_r": -70.37643207855973,
+          "bb_upper": 20.77928067531277,
+          "bb_middle": 12.986000000000004,
+          "bb_lower": 5.192719324687237,
+          "bb_width": 120.02588441880123,
+          "bb_position": 0.3405036271903403,
+          "atr": 0.8870074621934293,
+          "atr_percentage": 8.447690116127898,
+          "volume_sma": 7208.181824999981,
+          "volume_ratio": 0.0009495320964659515,
+          "vwap": 26.976825851746742,
+          "vwap_distance": -61.07770403492401,
+          "obv": -331548.98056898004,
+          "mfi": 9.009639576129596,
+          "current_price": 10.5,
+          "price_change_24h": -41.56928213689482,
+          "price_change_7d": -38.77551020408163
         },
         "signals": [
-          "TechnicalSignal(indicator='macd', signal_type='sell', strength=<SignalStrength.MODERATE: 3>, confidence=np.float64(0.06346929682016889), timeframe='1d', price_target=np.float64(9.945200000000002), stop_loss=np.float64(11.242400000000002), risk_reward_ratio=2.0, reasoning='MACD bearish crossover', timestamp='2026-12-17T20:20:44.171107')",
-          "TechnicalSignal(indicator='supertrend', signal_type='sell', strength=<SignalStrength.STRONG: 4>, confidence=0.8, timeframe='1d', price_target=np.float64(9.5128), stop_loss=np.float64(13.390989402002504), risk_reward_ratio=3.0, reasoning='SuperTrend bearish', timestamp='2026-12-17T20:20:44.171107')"
+          "TechnicalSignal(indicator='rsi_14', signal_type='buy', strength=<SignalStrength.STRONG: 4>, confidence=np.float64(0.09088318673774509), timeframe='1d', price_target=np.float64(11.55), stop_loss=np.float64(10.185), risk_reward_ratio=2.5, reasoning='Oversold RSI: 24.5', timestamp='2026-12-18T04:11:16.331620')",
+          "TechnicalSignal(indicator='macd', signal_type='buy', strength=<SignalStrength.MODERATE: 3>, confidence=np.float64(0.010857877472418398), timeframe='1d', price_target=np.float64(11.34), stop_loss=np.float64(10.08), risk_reward_ratio=2.0, reasoning='MACD bullish crossover', timestamp='2026-12-18T04:11:16.331620')",
+          "TechnicalSignal(indicator='supertrend', signal_type='sell', strength=<SignalStrength.STRONG: 4>, confidence=0.8, timeframe='1d', price_target=np.float64(9.24), stop_loss=np.float64(12.999390461802253), risk_reward_ratio=3.0, reasoning='SuperTrend bearish', timestamp='2026-12-18T04:11:16.331620')"
         ],
         "trend_analysis": {
           "direction": "TrendDirection.BEARISH",
-          "strength": 0.75,
-          "confidence": 1.0,
+          "strength": 0.35000000000000003,
+          "confidence": 0.7000000000000001,
           "key_levels": {
-            "sma_20": 13.368500000000003,
-            "sma_50": 16.720599999999997
+            "sma_20": 12.986000000000004,
+            "sma_50": 16.508399999999998
           },
           "trend_factors": [
             "Price below both MA20 and MA50",
             "SuperTrend bearish",
-            "MACD below signal line"
+            "MACD above signal line"
           ]
         },
         "support_resistance": {
           "immediate_support": 8.69,
           "immediate_resistance": 18.71,
           "strong_support": 8.69,
-          "strong_resistance": 21.92,
+          "strong_resistance": 21.02,
           "pivot_levels": {
-            "pivot_point": 10.583333333333334,
-            "resistance_1": 10.686666666666667,
-            "support_1": 10.416666666666668,
-            "resistance_2": 10.853333333333333,
-            "support_2": 10.313333333333334
+            "pivot_point": 10.713333333333333,
+            "resistance_1": 10.936666666666666,
+            "support_1": 10.386666666666667,
+            "resistance_2": 11.263333333333332,
+            "support_2": 10.163333333333334
           }
         },
         "volume_analysis": {
@@ -87,40 +88,39 @@
           "volume_price_trend": "bearish_divergence"
         },
         "risk_metrics": {
-          "volatility_score": 0.8048557933115993,
+          "volatility_score": 0.804456047461469,
           "risk_level": "high",
-          "sharpe_estimate": -0.8982296638460827,
-          "max_drawdown_estimate": -80.95927601809954,
+          "sharpe_estimate": -0.9359366431321684,
+          "max_drawdown_estimate": -80.99547511312215,
           "risk_factors": [
-            "High ATR: 8.7%"
+            "High ATR: 8.4%"
           ]
         },
         "ai_summary": {
-          "recommendation": "SELL",
-          "confidence": 0.6666666666666666,
+          "recommendation": "HOLD",
+          "confidence": 0.4666666666666666,
           "risk_level": "high",
           "trend_direction": "BEARISH",
-          "trend_strength": 0.75,
+          "trend_strength": 0.35000000000000003,
           "signal_count": {
-            "buy": 0,
-            "sell": 2,
+            "buy": 2,
+            "sell": 1,
             "warning": 0
           },
           "key_insights": [
-            "Strong bearish trend",
-            "24h price change: -37.5%"
+            "24h price change: -41.6%"
           ],
-          "action_priority": 8,
+          "action_priority": 10,
           "optimal_entry": {
-            "aggressive_entry": 10.81,
+            "aggressive_entry": 10.5,
             "conservative_entry": 8.69,
             "breakout_entry": 18.71
           },
           "risk_management": {
             "position_size": 0.1,
-            "stop_loss": 8.925676235275692,
-            "take_profit_1": 11.674800000000001,
-            "take_profit_2": 12.4315,
+            "stop_loss": 8.725985075613142,
+            "take_profit_1": 11.34,
+            "take_profit_2": 12.075,
             "max_risk_per_trade": 0.02,
             "hold_period_days": 7
           }
@@ -129,95 +129,96 @@
       "4h": {
         "symbol": "COMP",
         "timeframe": "4h",
-        "timestamp": "2026-12-17T20:20:44.171325",
+        "timestamp": "2026-12-18T04:11:16.331838",
         "data_quality": 1.0,
         "indicators": {
-          "sma_20": 10.671999999999981,
-          "sma_50": 11.02020000000003,
-          "sma_200": 15.16685000000002,
-          "ema_12": 10.709289621691156,
-          "ema_26": 10.824452582694224,
-          "ema_50": 11.241030406036932,
+          "sma_20": 10.632999999999985,
+          "sma_50": 11.005400000000035,
+          "sma_200": 15.126050000000015,
+          "ema_12": 10.651055715395476,
+          "ema_26": 10.786701636925379,
+          "ema_50": 11.204434826722837,
           "ichimoku_tenkan_sen": 10.76,
-          "ichimoku_kijun_sen": 11.02,
-          "ichimoku_senkou_span_a": 11.4925,
-          "ichimoku_senkou_span_b": 11.745000000000001,
-          "supertrend": 11.350593092756425,
+          "ichimoku_kijun_sen": 10.925,
+          "ichimoku_senkou_span_a": 11.485,
+          "ichimoku_senkou_span_b": 12.15,
+          "supertrend": 11.179233783480784,
           "supertrend_direction": "-1",
-          "rsi_14": 48.859561138480366,
-          "rsi_7": 60.98034764940916,
-          "macd": -0.11516296100306889,
-          "macd_signal": -0.17019839331833145,
-          "macd_histogram": 0.05503543231526256,
-          "stoch_k": 57.142857142857075,
-          "stoch_d": 59.32539682539672,
-          "williams_r": -41.07142857142843,
-          "bb_upper": 11.049456864045343,
-          "bb_middle": 10.671999999999981,
-          "bb_lower": 10.29454313595462,
-          "bb_width": 7.073779311194952,
-          "bb_position": 0.682802345307774,
-          "atr": 0.1881190289240077,
-          "atr_percentage": 1.7402315349121895,
-          "volume_sma": 281.35103999999916,
-          "volume_ratio": 4.3717627629882e-05,
-          "vwap": 16.955792486969365,
-          "vwap_distance": -36.24597606801596,
-          "obv": -2975.675168450005,
-          "mfi": 54.227645568694086,
-          "current_price": 10.81,
-          "price_change_24h": -3.9964476021314326,
-          "price_change_7d": -38.263849229011996
+          "rsi_14": 38.84986074948073,
+          "rsi_7": 37.270013321885294,
+          "macd": -0.1356459215299033,
+          "macd_signal": -0.16584060551335245,
+          "macd_histogram": 0.030194683983449155,
+          "stoch_k": 32.142857142856904,
+          "stoch_d": 47.42063492063472,
+          "williams_r": -96.4285714285715,
+          "bb_upper": 10.920125041537876,
+          "bb_middle": 10.632999999999985,
+          "bb_lower": 10.345874958462094,
+          "bb_width": 5.400640299781649,
+          "bb_position": 0.2683935903193708,
+          "atr": 0.20075338400086448,
+          "atr_percentage": 1.9119369904844234,
+          "volume_sma": 279.5023949999991,
+          "volume_ratio": 0.024487804478383886,
+          "vwap": 16.947820941866034,
+          "vwap_distance": -38.04513255115911,
+          "obv": -2803.0039684500034,
+          "mfi": 55.82946020782946,
+          "current_price": 10.5,
+          "price_change_24h": -7.079646017699121,
+          "price_change_7d": -40.136830102622575
         },
         "signals": [
-          "TechnicalSignal(indicator='macd', signal_type='buy', strength=<SignalStrength.MODERATE: 3>, confidence=np.float64(0.11007086463052512), timeframe='4h', price_target=np.float64(11.674800000000001), stop_loss=np.float64(10.3776), risk_reward_ratio=2.0, reasoning='MACD bullish crossover', timestamp='2026-12-17T20:20:44.172681')",
-          "TechnicalSignal(indicator='supertrend', signal_type='sell', strength=<SignalStrength.STRONG: 4>, confidence=0.8, timeframe='4h', price_target=np.float64(9.5128), stop_loss=np.float64(11.350593092756425), risk_reward_ratio=3.0, reasoning='SuperTrend bearish', timestamp='2026-12-17T20:20:44.172681')"
+          "TechnicalSignal(indicator='macd', signal_type='buy', strength=<SignalStrength.MODERATE: 3>, confidence=np.float64(0.06038936796689831), timeframe='4h', price_target=np.float64(11.34), stop_loss=np.float64(10.08), risk_reward_ratio=2.0, reasoning='MACD bullish crossover', timestamp='2026-12-18T04:11:16.333097')",
+          "TechnicalSignal(indicator='supertrend', signal_type='sell', strength=<SignalStrength.STRONG: 4>, confidence=0.8, timeframe='4h', price_target=np.float64(9.24), stop_loss=np.float64(11.179233783480784), risk_reward_ratio=3.0, reasoning='SuperTrend bearish', timestamp='2026-12-18T04:11:16.333097')"
         ],
         "trend_analysis": {
-          "direction": "TrendDirection.NEUTRAL",
-          "strength": 0.04999999999999999,
-          "confidence": 0.09999999999999998,
+          "direction": "TrendDirection.BEARISH",
+          "strength": 0.35000000000000003,
+          "confidence": 0.7000000000000001,
           "key_levels": {
-            "sma_20": 10.671999999999981,
-            "sma_50": 11.02020000000003
+            "sma_20": 10.632999999999985,
+            "sma_50": 11.005400000000035
           },
           "trend_factors": [
+            "Price below both MA20 and MA50",
             "SuperTrend bearish",
             "MACD above signal line"
           ]
         },
         "support_resistance": {
           "immediate_support": 10.48,
-          "immediate_resistance": 11.08,
+          "immediate_resistance": 11.04,
           "strong_support": 10.48,
           "strong_resistance": 12.24,
           "pivot_levels": {
-            "pivot_point": 10.839999999999998,
-            "resistance_1": 10.989999999999997,
-            "support_1": 10.719999999999995,
-            "resistance_2": 11.11,
-            "support_2": 10.569999999999997
+            "pivot_point": 10.700000000000001,
+            "resistance_1": 10.790000000000003,
+            "support_1": 10.520000000000001,
+            "resistance_2": 10.970000000000002,
+            "support_2": 10.43
           }
         },
         "volume_analysis": {
           "trend": "neutral",
           "strength": 0.5,
           "patterns": [],
-          "volume_price_trend": "bullish_confirmation"
+          "volume_price_trend": "neutral"
         },
         "risk_metrics": {
-          "volatility_score": 0.39692908052021814,
+          "volatility_score": 0.39754684124429784,
           "risk_level": "medium",
-          "sharpe_estimate": -1.2529437015309302,
-          "max_drawdown_estimate": -60.48265460030168,
+          "sharpe_estimate": -1.3199103427551773,
+          "max_drawdown_estimate": -60.482654600301686,
           "risk_factors": []
         },
         "ai_summary": {
           "recommendation": "HOLD",
           "confidence": 0.5,
           "risk_level": "medium",
-          "trend_direction": "NEUTRAL",
-          "trend_strength": 0.04999999999999999,
+          "trend_direction": "BEARISH",
+          "trend_strength": 0.35000000000000003,
           "signal_count": {
             "buy": 1,
             "sell": 1,
@@ -226,15 +227,15 @@
           "key_insights": [],
           "action_priority": 6,
           "optimal_entry": {
-            "aggressive_entry": 10.81,
+            "aggressive_entry": 10.5,
             "conservative_entry": 10.48,
-            "breakout_entry": 11.08
+            "breakout_entry": 11.04
           },
           "risk_management": {
             "position_size": 0.1,
             "stop_loss": 10.48,
-            "take_profit_1": 11.674800000000001,
-            "take_profit_2": 12.4315,
+            "take_profit_1": 11.34,
+            "take_profit_2": 12.075,
             "max_risk_per_trade": 0.02,
             "hold_period_days": 14
           }
@@ -243,115 +244,114 @@
       "1h": {
         "symbol": "COMP",
         "timeframe": "1h",
-        "timestamp": "2026-12-17T20:20:44.172891",
-        "data_quality": 0.962,
+        "timestamp": "2026-12-18T04:11:16.333298",
+        "data_quality": 0.9619238476953907,
         "indicators": {
-          "sma_20": 10.701999999999988,
-          "sma_50": 10.640000000000017,
-          "sma_200": 11.028300000000026,
-          "ema_12": 10.787970219253824,
-          "ema_26": 10.716158916636857,
-          "ema_50": 10.70750233737457,
-          "ichimoku_tenkan_sen": 10.844999999999999,
-          "ichimoku_kijun_sen": 10.76,
-          "ichimoku_senkou_span_a": 10.615,
-          "ichimoku_senkou_span_b": 10.82,
-          "supertrend": 11.131469795107597,
+          "sma_20": 10.72699999999998,
+          "sma_50": 10.64000000000001,
+          "sma_200": 11.011950000000027,
+          "ema_12": 10.666059344516935,
+          "ema_26": 10.679681063154915,
+          "ema_50": 10.690051351602527,
+          "ichimoku_tenkan_sen": 10.690000000000001,
+          "ichimoku_kijun_sen": 10.77,
+          "ichimoku_senkou_span_a": 10.5825,
+          "ichimoku_senkou_span_b": 10.71,
+          "supertrend": 10.792112981143598,
           "supertrend_direction": "-1",
-          "rsi_14": 54.94361427066452,
-          "rsi_7": 52.95955654304536,
-          "macd": 0.07181130261696644,
-          "macd_signal": 0.05148467355766335,
-          "macd_histogram": 0.020326629059303096,
-          "stoch_k": 67.44073536526383,
-          "stoch_d": 70.62973713917116,
-          "williams_r": -44.230769230769006,
-          "bb_upper": 11.046372044837842,
-          "bb_middle": 10.701999999999988,
-          "bb_lower": 10.357627955162133,
-          "bb_width": 6.435657724497376,
-          "bb_position": 0.6568071532212555,
-          "atr": 0.10191794520232245,
-          "atr_percentage": 0.9428117039992825,
-          "volume_sma": 49.8463549999979,
-          "volume_ratio": 0.0002467582634678206,
-          "vwap": 11.707416521157482,
-          "vwap_distance": -7.665367671302055,
-          "obv": 16454.772099999995,
-          "mfi": 39.37295640952614,
-          "current_price": 10.81,
-          "price_change_24h": 1.9811320754717063,
-          "price_change_7d": 0.27829313543600315
+          "rsi_14": 40.93440326406378,
+          "rsi_7": 31.98810990636096,
+          "macd": -0.013621718637979896,
+          "macd_signal": 0.025345231711509795,
+          "macd_histogram": -0.03896695034948969,
+          "stoch_k": 7.721129399170391,
+          "stoch_d": 10.485481065167882,
+          "williams_r": -100.0,
+          "bb_upper": 11.061929293406195,
+          "bb_middle": 10.72699999999998,
+          "bb_lower": 10.392070706593767,
+          "bb_width": 6.244603214434872,
+          "bb_position": 0.16112250485557358,
+          "atr": 0.09682361764977196,
+          "atr_percentage": 0.9221296919025901,
+          "volume_sma": 47.4743699999979,
+          "volume_ratio": 0.0004044287475536979,
+          "vwap": 11.70643988466056,
+          "vwap_distance": -10.305779524323261,
+          "obv": 16541.669799999992,
+          "mfi": 26.23938504062223,
+          "current_price": 10.5,
+          "price_change_24h": -0.28490028490027886,
+          "price_change_7d": -2.687673772011114
         },
         "signals": [
-          "TechnicalSignal(indicator='macd', signal_type='buy', strength=<SignalStrength.MODERATE: 3>, confidence=np.float64(0.04065325811860619), timeframe='1h', price_target=np.float64(11.674800000000001), stop_loss=np.float64(10.3776), risk_reward_ratio=2.0, reasoning='MACD bullish crossover', timestamp='2026-12-17T20:20:44.174240')",
-          "TechnicalSignal(indicator='supertrend', signal_type='sell', strength=<SignalStrength.STRONG: 4>, confidence=0.8, timeframe='1h', price_target=np.float64(9.5128), stop_loss=np.float64(11.131469795107597), risk_reward_ratio=3.0, reasoning='SuperTrend bearish', timestamp='2026-12-17T20:20:44.174240')"
+          "TechnicalSignal(indicator='macd', signal_type='sell', strength=<SignalStrength.MODERATE: 3>, confidence=np.float64(0.07793390069897937), timeframe='1h', price_target=np.float64(9.66), stop_loss=np.float64(10.92), risk_reward_ratio=2.0, reasoning='MACD bearish crossover', timestamp='2026-12-18T04:11:16.334577')",
+          "TechnicalSignal(indicator='supertrend', signal_type='sell', strength=<SignalStrength.STRONG: 4>, confidence=0.8, timeframe='1h', price_target=np.float64(9.24), stop_loss=np.float64(10.792112981143598), risk_reward_ratio=3.0, reasoning='SuperTrend bearish', timestamp='2026-12-18T04:11:16.334577')"
         ],
         "trend_analysis": {
-          "direction": "TrendDirection.NEUTRAL",
-          "strength": 0.25,
-          "confidence": 0.5,
+          "direction": "TrendDirection.BEARISH",
+          "strength": 0.45,
+          "confidence": 0.9,
           "key_levels": {
-            "sma_20": 10.701999999999988,
-            "sma_50": 10.640000000000017
+            "sma_20": 10.72699999999998,
+            "sma_50": 10.64000000000001
           },
           "trend_factors": [
-            "Price above both MA20 and MA50",
             "SuperTrend bearish",
-            "MACD above signal line"
+            "MACD below signal line"
           ]
         },
         "support_resistance": {
-          "immediate_support": 10.51,
+          "immediate_support": 10.5,
           "immediate_resistance": 11.04,
           "strong_support": 10.48,
           "strong_resistance": 11.04,
           "pivot_levels": {
-            "pivot_point": 10.856666666666667,
-            "resistance_1": 10.883333333333335,
-            "support_1": 10.843333333333335,
-            "resistance_2": 10.896666666666667,
-            "support_2": 10.816666666666668
+            "pivot_point": 10.536666666666667,
+            "resistance_1": 10.563333333333334,
+            "support_1": 10.493333333333334,
+            "resistance_2": 10.606666666666667,
+            "support_2": 10.466666666666667
           }
         },
         "volume_analysis": {
-          "trend": "increasing",
+          "trend": "decreasing",
           "strength": 1.0,
           "patterns": [
-            "Volume increasing"
+            "Volume decreasing"
           ],
-          "volume_price_trend": "bullish_confirmation"
+          "volume_price_trend": "bearish_divergence"
         },
         "risk_metrics": {
-          "volatility_score": 0.3995124820771435,
+          "volatility_score": 0.400212085334868,
           "risk_level": "medium",
-          "sharpe_estimate": -0.6914018778167406,
-          "max_drawdown_estimate": -50.859291084855016,
+          "sharpe_estimate": -0.7596885542745483,
+          "max_drawdown_estimate": -50.85929108485501,
           "risk_factors": []
         },
         "ai_summary": {
-          "recommendation": "HOLD",
-          "confidence": 0.5,
+          "recommendation": "SELL",
+          "confidence": 0.6666666666666666,
           "risk_level": "medium",
-          "trend_direction": "NEUTRAL",
-          "trend_strength": 0.25,
+          "trend_direction": "BEARISH",
+          "trend_strength": 0.45,
           "signal_count": {
-            "buy": 1,
-            "sell": 1,
+            "buy": 0,
+            "sell": 2,
             "warning": 0
           },
           "key_insights": [],
           "action_priority": 6,
           "optimal_entry": {
-            "aggressive_entry": 10.81,
-            "conservative_entry": 10.51,
+            "aggressive_entry": 10.5,
+            "conservative_entry": 10.5,
             "breakout_entry": 11.04
           },
           "risk_management": {
             "position_size": 0.1,
-            "stop_loss": 10.606164109595356,
-            "take_profit_1": 11.674800000000001,
-            "take_profit_2": 12.4315,
+            "stop_loss": 10.5,
+            "take_profit_1": 11.34,
+            "take_profit_2": 12.075,
             "max_risk_per_trade": 0.02,
             "hold_period_days": 14
           }
@@ -361,17 +361,16 @@
     "summary": {
       "status": "analyzed",
       "data_quality": 1.0,
-      "signal_count": 2,
-      "recommendation": "SELL",
-      "confidence": 0.6666666666666666,
+      "signal_count": 3,
+      "recommendation": "HOLD",
+      "confidence": 0.4666666666666666,
       "risk_level": "high",
       "trend_direction": "BEARISH",
       "key_insights": [
-        "Strong bearish trend",
-        "24h price change: -37.5%"
+        "24h price change: -41.6%"
       ]
     },
-    "last_updated": "2026-12-17T20:20:44.169697"
+    "last_updated": "2026-12-18T04:11:16.330292"
   },
   "ai_recommendation": {
     "symbol": "COMP",

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T20:20:44.178203",
+  "generated_at": "2026-12-18T04:11:16.338258",
   "summary": {
     "total_analyzed": 39,
     "market_sentiment": {
       "bullish": 6,
-      "bearish": 2,
-      "neutral": 31
+      "bearish": 1,
+      "neutral": 32
     },
     "risk_distribution": {
       "medium": 6,
@@ -13,24 +13,24 @@
       "very_high": 22,
       "unknown": 1
     },
-    "data_quality_average": 0.9674358974358975
+    "data_quality_average": 0.9674871794871794
   },
   "ai_insights": {
     "portfolio_health": {
       "total_value": 3003977904.3995724,
-      "risk_score": 0.5117730426456393,
+      "risk_score": 0.5612305662040974,
       "diversification_score": 0.5,
-      "momentum_score": 0.3046687319134792,
-      "overall_score": 0.4309652297559466
+      "momentum_score": 0.2866812765420822,
+      "overall_score": 0.4084835701126616
     },
     "top_recommendations": [
       {
         "symbol": "BTC",
-        "action": "strong_buy",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 10,
-        "target_allocation": 0.15,
-        "expected_roi": 0.09322367869745092,
+        "urgency": 9,
+        "target_allocation": 0,
+        "expected_roi": 0.05,
         "reasoning": [
           "Strong macd: MACD bullish crossover",
           "Strong supertrend: SuperTrend bullish",
@@ -40,11 +40,11 @@
       },
       {
         "symbol": "ETH",
-        "action": "strong_buy",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 10,
-        "target_allocation": 0.15,
-        "expected_roi": 0.09297732336955397,
+        "urgency": 9,
+        "target_allocation": 0,
+        "expected_roi": 0.05,
         "reasoning": [
           "Strong macd: MACD bullish crossover",
           "Strong supertrend: SuperTrend bullish",
@@ -54,14 +54,14 @@
       },
       {
         "symbol": "SOL",
-        "action": "reduce",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 7,
-        "target_allocation": 0.04,
+        "urgency": 9,
+        "target_allocation": 0,
         "expected_roi": 0.05,
         "reasoning": [
           "Strong supertrend: SuperTrend bullish",
-          "Strong macd: MACD bullish crossover",
+          "Sell supertrend: SuperTrend bearish",
           "Sell supertrend: SuperTrend bearish"
         ],
         "risk_level": "conservative"
@@ -86,7 +86,7 @@
         "confidence": 1.0,
         "urgency": 7,
         "target_allocation": 0.07500000000000001,
-        "expected_roi": 0.09160339617707332,
+        "expected_roi": 0.09156041284166776,
         "reasoning": [
           "Strong supertrend: SuperTrend bullish",
           "Sell supertrend: SuperTrend bearish",
@@ -97,33 +97,33 @@
     ],
     "executive_summary": {
       "overall_health": "good",
-      "immediate_actions_needed": 33,
+      "immediate_actions_needed": 34,
       "profit_opportunities": 5,
       "risk_alerts": 3,
       "portfolio_balance": "balanced",
       "key_recommendations": [
         {
-          "symbol": "BTC",
-          "action": "strong_buy",
-          "reasoning": "Strong macd: MACD bullish crossover"
-        },
-        {
-          "symbol": "ETH",
-          "action": "strong_buy",
-          "reasoning": "Strong macd: MACD bullish crossover"
-        },
-        {
           "symbol": "SYRUP",
+          "action": "stop_loss",
+          "reasoning": "Strong supertrend: SuperTrend bullish"
+        },
+        {
+          "symbol": "HBAR",
+          "action": "stop_loss",
+          "reasoning": "Strong supertrend: SuperTrend bullish"
+        },
+        {
+          "symbol": "REZ",
           "action": "stop_loss",
           "reasoning": "Strong supertrend: SuperTrend bullish"
         }
       ],
-      "performance_outlook": "neutral"
+      "performance_outlook": "negative"
     }
   },
   "metadata": {
-    "generated_at": "2026-12-17T20:20:44.176782",
-    "analysis_duration": 16.083871841430664,
+    "generated_at": "2026-12-18T04:11:16.336968",
+    "analysis_duration": 16.697789192199707,
     "total_holdings": 48,
     "successful_analyses": 39,
     "data_completeness": 0.8125,
