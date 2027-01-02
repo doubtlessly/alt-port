@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T16:25:28.593088",
+  "generated_at": "2027-01-02T01:06:44.146366",
   "summary": {
     "total_analyzed": 39,
     "market_sentiment": {
-      "bullish": 6,
+      "bullish": 4,
       "bearish": 1,
-      "neutral": 32
+      "neutral": 34
     },
     "risk_distribution": {
       "medium": 6,
@@ -18,19 +18,19 @@
   "ai_insights": {
     "portfolio_health": {
       "total_value": 3003977904.3995724,
-      "risk_score": 0.4037826679532958,
+      "risk_score": 0.44600032026415365,
       "diversification_score": 0.5,
-      "momentum_score": 0.42142824242206894,
-      "overall_score": 0.5058818581562577
+      "momentum_score": 0.38213096814209874,
+      "overall_score": 0.47871021595931507
     },
     "top_recommendations": [
       {
         "symbol": "BTC",
-        "action": "buy",
+        "action": "reduce",
         "confidence": 1.0,
-        "urgency": 8,
-        "target_allocation": 0.12,
-        "expected_roi": 0.09531919704046583,
+        "urgency": 7,
+        "target_allocation": 0.04,
+        "expected_roi": 0.05,
         "reasoning": [
           "Strong macd: MACD bullish crossover",
           "Strong supertrend: SuperTrend bullish",
@@ -40,29 +40,29 @@
       },
       {
         "symbol": "ETH",
-        "action": "strong_buy",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 8,
-        "target_allocation": 0.15,
-        "expected_roi": 0.09513979744727019,
+        "urgency": 9,
+        "target_allocation": 0,
+        "expected_roi": 0.05,
         "reasoning": [
           "Strong macd: MACD bullish crossover",
           "Strong supertrend: SuperTrend bullish",
-          "Strong macd: MACD bullish crossover"
+          "Sell macd: MACD bearish crossover"
         ],
         "risk_level": "conservative"
       },
       {
         "symbol": "SOL",
-        "action": "reduce",
+        "action": "sell",
         "confidence": 1.0,
-        "urgency": 7,
-        "target_allocation": 0.04,
+        "urgency": 9,
+        "target_allocation": 0,
         "expected_roi": 0.05,
         "reasoning": [
           "Strong macd: MACD bullish crossover",
           "Strong supertrend: SuperTrend bullish",
-          "Sell supertrend: SuperTrend bearish"
+          "Strong bollinger_bands: Price at lower Bollinger Band (0.03)"
         ],
         "risk_level": "conservative"
       },
@@ -75,21 +75,21 @@
         "expected_roi": 0.05,
         "reasoning": [
           "Strong supertrend: SuperTrend bullish",
-          "Sell supertrend: SuperTrend bearish",
+          "Strong bollinger_bands: Price at lower Bollinger Band (0.03)",
           "Sell supertrend: SuperTrend bearish"
         ],
         "risk_level": "conservative"
       },
       {
         "symbol": "PEPE",
-        "action": "sell",
+        "action": "buy",
         "confidence": 1.0,
-        "urgency": 8,
-        "target_allocation": 0,
-        "expected_roi": 0.05,
+        "urgency": 7,
+        "target_allocation": 0.12,
+        "expected_roi": 0.09269270061862081,
         "reasoning": [
           "Strong supertrend: SuperTrend bullish",
-          "Sell supertrend: SuperTrend bearish",
+          "Strong bollinger_bands: Price at lower Bollinger Band (0.04)",
           "Sell supertrend: SuperTrend bearish"
         ],
         "risk_level": "conservative"
@@ -97,16 +97,11 @@
     ],
     "executive_summary": {
       "overall_health": "good",
-      "immediate_actions_needed": 33,
+      "immediate_actions_needed": 29,
       "profit_opportunities": 5,
-      "risk_alerts": 2,
+      "risk_alerts": 1,
       "portfolio_balance": "balanced",
       "key_recommendations": [
-        {
-          "symbol": "XRP",
-          "action": "stop_loss",
-          "reasoning": "Strong supertrend: SuperTrend bullish"
-        },
         {
           "symbol": "SEI",
           "action": "stop_loss",
@@ -116,14 +111,19 @@
           "symbol": "HBAR",
           "action": "strong_buy",
           "reasoning": "Strong supertrend: SuperTrend bullish"
+        },
+        {
+          "symbol": "SAHARA",
+          "action": "strong_buy",
+          "reasoning": "Sell supertrend: SuperTrend bearish"
         }
       ],
       "performance_outlook": "neutral"
     }
   },
   "metadata": {
-    "generated_at": "2027-01-01T16:25:28.592510",
-    "analysis_duration": 15.53545355796814,
+    "generated_at": "2027-01-02T01:06:44.145172",
+    "analysis_duration": 18.054452419281006,
     "total_holdings": 48,
     "successful_analyses": 39,
     "data_completeness": 0.8125,
